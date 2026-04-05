@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "grug",
+  "description": "Grug-brained developer mode. Fight complexity. Speak wisdom. Based on grugbrain.dev.",
+  "owner": {
+    "name": "lbzepoqo",
+    "url": "https://github.com/lbzepoqo"
+  },
+  "plugins": [
+    {
+      "name": "grug",
+      "description": "Channel the grug-brained developer. Fight complexity demon. Say no. Prefer simple.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
