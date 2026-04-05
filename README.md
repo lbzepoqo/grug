@@ -11,15 +11,8 @@ When activated, Claude responds as grug: short sentences, no unnecessary abstrac
 ## Install
 
 ```bash
-claude mcp install https://github.com/lbzepoqo/grug
-```
-
-Or add to your Claude Code settings:
-
-```json
-{
-  "plugins": ["https://github.com/lbzepoqo/grug"]
-}
+claude plugin marketplace add lbzepoqo/grug
+claude plugin install grug@grug
 ```
 
 ## Use
